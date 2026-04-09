@@ -1,0 +1,67 @@
+# ========================
+# 1. 依赖包 (全宇宙通用拦截)
+# ========================
+# 只要写 node_modules/（前面不加斜杠），它就会拦截 learn/ 下面任何层级的 node_modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# 2. 编译打包产物
+# ========================
+dist/
+build/
+out/
+/nest-learn/dist/
+
+# ========================
+# 3. 环境变量与机密文件 (极其重要)
+# ========================
+# 绝对不能把包含数据库密码的 .env 传上 Github！
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# ========================
+# 4. 编辑器与系统文件
+# ========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# ========================
+# 5. Prisma 专属 (针对你现在的项目)
+# ========================
+# 忽略 Prisma 自动生成的繁重客户端代码
+generated/
+/nest-learn/generated/
+# ========================
+# 6. 测试报告与覆盖率 (NestJS 自带 Jest，测试时会生成)
+# ========================
+coverage/
+.nyc_output/
+
+# ========================
+# 7. 编译缓存 (提升二次启动速度的临时文件，不能提交)
+# ========================
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+
+# ========================
+# 8. Vue / Vite 专属预留 (为你将来的 vue-learn 提前打疫苗)
+# ========================
+.vite/
+.nuxt/
+.output/
